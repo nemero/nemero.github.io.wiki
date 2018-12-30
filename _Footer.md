@@ -1,0 +1,1 @@
+menu [home](home) [editor](editor)
