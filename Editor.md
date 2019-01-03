@@ -1,4 +1,5 @@
 ## Editor Features:
+[Editor](http://nemero.github.io/map-editor.html)
 
 ### Areas 
 1. Actions Tabs 
